@@ -1,0 +1,99 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "47408ebb348569d7e122c408",
+  "owner": "br5cqyxe",
+  "repo": "page-3736097a3c4d0f9323438ebf",
+  "title": "机场推荐",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "3736097a3c4d0f9323438ebf",
+      "a": "机场推荐",
+      "b": "",
+      "entity": "机场推荐",
+      "brand": "机场推荐",
+      "separator": "",
+      "path": "index.html",
+      "hash": "850d56fc26125abe78839bd0d85eb44becf7abdde21ec7803c28733a759d8304",
+      "content": {
+        "keyword1": "机场推荐",
+        "keyword2": "",
+        "primary_entity": "机场推荐",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "机场推荐为您提供专业的高速VPN加速服务，多种套餐选择，支持机场订阅和客户端下载，解锁流媒体，保障网络安全与加速。",
+          "AI_DESCRIPTION": "机场推荐为您提供专业的高速VPN加速服务，多种套餐选择，支持机场订阅和客户端下载，解锁流媒体，保障网络安全与加速。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n\n\n\n\n\n\n\n\n\n\n<style>\nbody {\n  font-family: system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif;\n  background-color: #F8F4EB;\n  color: #333333;\n  line-height: 1.7;\n  margin: 0;\n  padding: 0;\n}\nmain {\n  max-width: 1200px;\n  margin: 0 auto;\n  padding: 20px;\n}\nh1 {\n  font-size: 2.8rem;\n  color: #228B22;\n  text-align: center;\n  margin-bottom: 40px;\n  padding-top: 20px;\n}\nh2 {\n  font-size: 1.8rem;\n  color: #228B22;\n  margin: 40px 0 20px;\n  border-bottom: 3px solid #228B22;\n  padding-bottom: 10px;\n}\nh3 {\n  font-size: 1.4rem;\n  color: #2C3E50;\n  margin: 25px 0 10px;\n}\np {\n  margin-bottom: 15px;\n  font-size: 1rem;\n}\nul, ol {\n  padding-left: 25px;\n  margin-bottom: 20px;\n}\nli {\n  margin-bottom: 8px;\n}\n.plan-card {\n  background-color: #ffffff;\n  border: 2px solid #228B22;\n  border-radius: 12px;\n  padding: 25px;\n  margin-bottom: 25px;\n  box-shadow: 0 2px 6px rgba(34, 139, 34, 0.1);\n}\n.plan-card h3 {\n  color: #228B22;\n  margin-top: 0;\n}\n.plan-card.featured {\n  border-color: #228B22;\n  position: relative;\n}\n.plan-card.featured::after {\n  content: \"推荐\";\n  position: absolute;\n  top: -10px;\n  right: 25px;\n  background-color: #228B22;\n  color: #ffffff;\n  padding: 4px 14px;\n  border-radius: 20px;\n  font-size: 0.85rem;\n  font-weight: bold;\n}\na {\n  color: #228B22;\n  text-decoration: none;\n}\na:hover {\n  text-decoration: underline;\n}\ndetails {\n  background-color: #ffffff;\n  border: 1px solid #e0e0e0;\n  border-radius: 8px;\n  padding: 15px;\n  margin-bottom: 15px;\n  cursor: pointer;\n}\ndetails summary {\n  font-weight: 600;\n  color: #228B22;\n  font-size: 1.1rem;\n  list-style: none;\n}\ndetails summary::-webkit-details-marker {\n  display: none;\n}\n</style>\n\n\n<main>\n<h1>机场推荐</h1>\n<h2>品牌简介</h2>\n<p>机场推荐是一款专业的高速VPN加速平台，专注于为您提供稳定、可靠的网络加速服务。我们支持多种套餐选择，涵盖个人、家庭和企业需求，帮助您轻松解锁流媒体内容，提升在线体验。</p>\n<h2>套餐选择</h2>\n<div class=\"plan-card\">\n<h3>基础版</h3>\n<p>¥15/月 | 按年付仅需 ¥150/年</p>\n<ul>\n<li>每月 100GB 极速流量</li>\n<li>支持 3 台设备同时在线</li>\n<li>解锁基础流媒体</li>\n<li>普通线路节点池</li>\n</ul>\n<p>适合个人用户日常使用，性价比高。</p>\n</div>\n<div class=\"plan-card featured\">\n<h3>旗舰版</h3>\n<p>¥35/月 | 按年付仅需 ¥350/年</p>\n<ul>\n<li>每月 300GB 极速流量</li>\n<li>支持 5 台设备同时在线</li>\n<li>全节点原生流媒体解锁</li>\n<li>IPLC 专线游戏加速优化</li>\n<li>7x24 优先工单支持</li>\n</ul>\n<p>家庭娱乐与游戏玩家的最佳选择。</p>\n</div>\n<div class=\"plan-card\">\n<h3>团队版</h3>\n<p>¥85/月 | 按年付仅需 ¥850/年</p>\n<ul>\n<li>每月 1000GB 极速流量</li>\n<li>支持 20 台设备同时在线</li>\n<li>VIP 专属高带宽节点</li>\n<li>支持企业定制路由</li>\n<li>专属客户经理服务</li>\n</ul>\n<p>企业级VPN解决方案，专业定制服务。</p>\n</div>\n<h2>使用场景</h2>\n<p>机场推荐广泛适用于以下场景：</p>\n<ul>\n<li>海外留学或工作：稳定连接，确保远程办公顺畅</li>\n<li>在线视频和直播：解锁Netflix、YouTube等平台内容</li>\n<li>跨境购物和社交：访问被屏蔽网站</li>\n<li>家庭多人在线：多设备同时使用无压力</li>\n</ul>\n<h2>操作说明</h2>\n<p>使用机场推荐非常简单，以下是详细操作步骤：</p>\n<ol>\n<li>访问官网并选择合适的套餐进行订阅。</li>\n<li>完成支付后，获取专属的机场订阅链接。</li>\n<li>下载官方客户端并进行安装。</li>\n<li>在客户端中粘贴订阅链接并选择节点连接。</li>\n<li>享受高速网络加速和流媒体解锁服务。</li>\n</ol>\n<h2>常见问题</h2>\n<details>\n<summary>1. 什么是机场推荐？</summary>\n<p>机场推荐是一款专注于提供VPN加速服务的平台，旨在帮助用户获得稳定、高速的网络连接体验，支持多种设备和流媒体解锁。</p>\n</details>\n<details>\n<summary>2. 如何选择套餐？</summary>\n<p>根据您的使用需求选择：基础版适合轻度用户，旗舰版适合需要全面解锁的用户，团队版适合大型团队或企业。</p>\n</details>\n<details>\n<summary>3. 客户端如何下载和使用？</summary>\n<p>请访问官网下载官方客户端，按照提示安装后，使用提供的订阅链接连接节点即可。</p>\n</details>\n<details>\n<summary>4. 支持哪些设备？</summary>\n<p>基础版支持3台设备同时在线，旗舰版支持5台，团队版支持20台，具体以所选套餐为准。</p>\n</details>\n<details>\n<summary>5. 流量和节点质量如何？</summary>\n<p>基础版提供普通节点池，旗舰版有IPLC专线优化游戏加速，团队版提供VIP高带宽节点，企业可定制。</p>\n</details>\n<details>\n<summary>6. 年付 vs 月付？</summary>\n<p>年付可享受大幅优惠，基础版年付仅需¥150，旗舰版¥350，团队版¥850，长期使用更划算。</p>\n</details>\n<details>\n<summary>7. 售后支持如何？</summary>\n<p>旗舰版以上提供7x24工单优先支持，团队版有专属客户经理服务，快速响应您的需求。</p>\n</details>\n<h2>广告与资源</h2>\n<div>\n<p>更多优质VPN加速推荐，欢迎访问官网获取最新信息。</p>\n</div>\n<section>\n<h2>友情链接</h2>\n<p>发现更多机场资源：</p>\n<ul>\n<li><a href=\"#\">机场订阅指南</a></li>\n<li><a href=\"#\">客户端下载教程</a></li>\n<li><a href=\"#\">网络加速技巧</a></li>\n</ul>\n</section>\n<section><h2>套餐</h2>{{PLANS_HTML}}</section><section><h2>客户端</h2>{{CLIENTS_HTML}}</section></main>\n\n",
+          "hash": "e3f3882abc59481b4af10aa5bfb9451c40550da831efb7e149324a44bf5843b8",
+          "seo": {
+            "title": "机场推荐 - 专业VPN加速器，机场订阅与客户端下载",
+            "keywords": "机场推荐, VPN加速器, 机场订阅, 客户端下载, VPN流量加速, 高速节点",
+            "description": "机场推荐为您提供专业的高速VPN加速服务，多种套餐选择，支持机场订阅和客户端下载，解锁流媒体，保障网络安全与加速。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "j01dvs.cn",
+    "host": "p-ed6eb9917d.j01dvs.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "d17a9171b048954fff6bcc1224e93927346417f8e4075d119abcd3dbbef35a6c",
+    "sitemap.xml": "1e997ec76dc066311dab792b25b2df2617dfcdaaaa1a562ab8c2bbe777aacbed",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "fa99ae6ed17abb6bea1d831f37bf0986b5df8f464ff7239b0dbd77f743494293",
+    "robots.txt": "7651c64af6e3bab76f001ced28a7c491253c57744ef98d5c2580f878504e0416",
+    "234a17f5262bccaf28ec8253fb273061.txt": "6bb990fdd0307623630595763c0c75d9bb922e4da1a3d331f0fe412b4bbc6fb0"
+  },
+  "revision": "d9dbaabc7066418b46a4a34380f05942d683f48c96eb7f85787c6d6f3571ded1"
+}
